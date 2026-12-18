@@ -1150,7 +1150,7 @@ body.menu-open .nav,body.bag-open .nav{
 
 /* ---------- close + footer (one finale) ---------- */
 .close{
-  position:relative;color:var(--white);overflow:clip;
+  position:relative;color:var(--white);overflow:visible;
   background:linear-gradient(180deg,var(--ocean-deep) 0%,var(--ocean) 14%,var(--ocean) 100%);
 }
 .close::before{
@@ -1167,21 +1167,21 @@ body.menu-open .nav,body.bag-open .nav{
   overflow:visible;
 }
 .close__name{
-  --disc-size:clamp(5rem,24vw,11.5rem);
-  --name:clamp(3rem,12vw,8.25rem);
-  --close-gap:clamp(0.4rem,2vw,1.35rem);
-  display:flex;align-items:center;justify-content:center;gap:var(--close-gap);margin:0;max-width:100%;
+  --disc-size:clamp(4rem,20vw,11.5rem);
+  --name:clamp(2.15rem,9vw,8.25rem);
+  --close-gap:clamp(0.35rem,1.8vw,1.35rem);
+  display:flex;align-items:center;justify-content:center;gap:var(--close-gap);margin:0;width:100%;max-width:100%;
   font-family:var(--ar-display);font-weight:700;font-size:var(--name);line-height:1;color:var(--white);
   filter:drop-shadow(0 .35em 1.2em rgba(8,32,42,.28));
 }
 .close__word{
-  position:relative;z-index:2;white-space:nowrap;padding-block:.08em;flex:0 1 auto;
+  position:relative;z-index:2;white-space:nowrap;padding-block:.08em;flex:0 1 auto;min-width:0;
   text-shadow:0 2px 28px rgba(8,32,42,.35);
 }
 .close__word--first{align-self:flex-end;transform:translateY(.06em)}
 .close__word--last{align-self:flex-start;transform:translateY(-.04em)}
 .close__disc{
-  flex:none;width:var(--disc-size);max-width:min(46%,19rem);aspect-ratio:1;
+  flex:none;width:var(--disc-size);max-width:min(40%,8.75rem);aspect-ratio:1;
   margin:0;position:relative;z-index:3;
 }
 .close__spin{
@@ -1237,6 +1237,16 @@ body.menu-open .nav,body.bag-open .nav{
 .ftr__copy{
   font-family:var(--en-text);font-size:.75rem;letter-spacing:.06em;
   color:rgba(250,249,245,.45);line-height:1.5;
+}
+@media (max-width:899px){
+  .close__name{
+    --name:clamp(1.85rem,8.2vw,2.65rem);
+    --disc-size:clamp(3.5rem,18vw,5.75rem);
+    --close-gap:clamp(0.28rem,1.4vw,0.55rem);
+  }
+  .close__disc{max-width:min(36%,5.75rem)}
+  .close__lockup{padding-inline:clamp(.65rem,3vw,var(--gutter))}
+  .close__word--first,.close__word--last{align-self:center;transform:none}
 }
 @media (min-width:900px){
   .close__name{

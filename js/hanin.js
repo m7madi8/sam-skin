@@ -1525,11 +1525,13 @@
     });
     gsap.from('.close__word', {
       opacity: 0, yPercent: 25, duration: 1.4, stagger: .12, ease: 'expo.out',
-      scrollTrigger: { trigger: '.close__name', start: 'top 85%', once: true }
+      clearProps: 'opacity,transform',
+      scrollTrigger: { trigger: '.close__name', start: 'top 92%', once: true }
     });
-    gsap.from('.ftr__sign, .ftr__meta', {
-      opacity: 0, y: 14, duration: .95, stagger: .08, ease: 'expo.out',
-      scrollTrigger: { trigger: '.ftr', start: 'top 92%', once: true }
+    gsap.from('.ftr__meta', {
+      opacity: 0, y: 14, duration: .95, ease: 'expo.out',
+      clearProps: 'opacity,transform',
+      scrollTrigger: { trigger: '.ftr', start: 'top 96%', once: true }
     });
     gsap.to('.seal__ring', {
       rotate: 120, ease: 'none',
