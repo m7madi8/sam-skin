@@ -1151,8 +1151,6 @@ body.menu-open .nav,body.bag-open .nav{
 /* ---------- close + footer (one finale) ---------- */
 .close{
   position:relative;color:var(--white);overflow:clip;
-  min-height:clamp(32rem,78vh,52rem);
-  display:grid;align-items:center;
   background:linear-gradient(180deg,var(--ocean-deep) 0%,var(--ocean) 14%,var(--ocean) 100%);
 }
 .close::before{
@@ -1160,8 +1158,8 @@ body.menu-open .nav,body.bag-open .nav{
   background:linear-gradient(to bottom,color-mix(in srgb,var(--ocean-deep) 90%,var(--olive)),transparent);
 }
 .ftr__sign{
-  display:grid;justify-items:center;gap:clamp(.75rem,2vw,1.25rem);
-  padding-block:clamp(3.5rem,11vh,7rem) clamp(1.25rem,3vw,2rem);
+  display:grid;justify-items:center;gap:clamp(.55rem,1.5vw,.95rem);
+  padding-block:clamp(2rem,5vh,3.25rem) clamp(.65rem,1.8vw,1rem);
   width:100%;
 }
 .close__lockup{
@@ -1203,7 +1201,7 @@ body.menu-open .nav,body.bag-open .nav{
 }
 .close__latin{
   display:flex;align-items:center;justify-content:center;gap:clamp(.85rem,3vw,1.75rem);
-  margin:clamp(.5rem,2vw,1rem) 0 0;padding:0;
+  margin:clamp(.35rem,1.2vw,.65rem) 0 0;padding:0;
   font-family:var(--en-text);font-weight:500;
   font-size:clamp(.62rem,1.15vw,.8rem);letter-spacing:.46em;text-transform:uppercase;
   color:rgba(184,201,217,.78);
@@ -1221,8 +1219,8 @@ body.menu-open .nav,body.bag-open .nav{
 :root[dir="rtl"] .close__latin::after{--latin-fade:right;background:linear-gradient(to right,transparent,rgba(184,201,217,.42))}
 .ftr{
   position:relative;margin:0;width:100%;
-  padding:0 var(--gutter) calc(1.15rem + env(safe-area-inset-bottom,0px));
-  display:grid;justify-items:center;gap:.65rem;
+  padding:0 var(--gutter) calc(.85rem + env(safe-area-inset-bottom,0px));
+  display:grid;justify-items:center;gap:.45rem;
   font-family:var(--ui);font-size:.85rem;color:rgba(250,249,245,.72);
   background:transparent;
 }
@@ -1250,11 +1248,11 @@ body.menu-open .nav,body.bag-open .nav{
   .close__name{--close-gap:clamp(0.55rem,2.2vw,1.65rem)}
 }
 @media (min-width:1200px){
-  .close{min-height:clamp(36rem,82vh,56rem)}
   .close__name{
-    --name:clamp(5rem,8.5vw,12.25rem);
-    --close-gap:clamp(0.65rem,2.5vw,1.85rem);
+    --name:clamp(4.75rem,7.5vw,11rem);
+    --close-gap:clamp(0.55rem,2vw,1.5rem);
   }
+  .ftr__sign{padding-block:clamp(2.35rem,5.5vh,3.5rem) clamp(.75rem,1.5vw,1rem)}
 }
 
 /* ---------- initial states (JS motion only) ---------- */
