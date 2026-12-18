@@ -1527,13 +1527,9 @@
       opacity: 0, yPercent: 25, duration: 1.4, stagger: .12, ease: 'expo.out',
       scrollTrigger: { trigger: '.close__name', start: 'top 85%', once: true }
     });
-    gsap.from('.close__ways li', {
-      opacity: 0, y: 24, duration: 1.1, stagger: .09, ease: 'expo.out',
-      scrollTrigger: { trigger: '.close__ways', start: 'top 85%', once: true }
-    });
-    gsap.from('.ftr > *', {
-      opacity: 0, y: 14, duration: .95, stagger: .07, ease: 'expo.out',
-      scrollTrigger: { trigger: '.ftr', start: 'top 94%', once: true }
+    gsap.from('.ftr__sign, .ftr__meta', {
+      opacity: 0, y: 14, duration: .95, stagger: .08, ease: 'expo.out',
+      scrollTrigger: { trigger: '.ftr', start: 'top 92%', once: true }
     });
     gsap.to('.seal__ring', {
       rotate: 120, ease: 'none',
@@ -1600,11 +1596,10 @@
     mail.textContent = STUDIO.email;
     mail.hidden = false;
   }
-  var year = $('[data-year]');
-  if (year) {
+  $$('[data-year]').forEach(function (el) {
     var y = String(new Date().getFullYear());
-    year.textContent = y.replace(/\d/g, function (d) { return INDIC[d]; });
-  }
+    el.textContent = el.closest('.ftr__copy') ? y : y.replace(/\d/g, function (d) { return INDIC[d]; });
+  });
 
   applyLang('ar', true);
   updateNav();

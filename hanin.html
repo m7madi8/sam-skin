@@ -179,7 +179,7 @@
       <span class="hero__spin">
         <picture>
           <source type="image/webp" srcset="img/hanin/plate-disc-700.webp 700w, img/hanin/plate-disc.webp 1200w" sizes="(min-width:900px) 34vw, 70vw">
-          <img src="img/hanin/plate-disc.jpg" width="1200" height="1200" alt="" fetchpriority="high" decoding="async">
+          <img src="img/hanin/plate-disc.png" width="1200" height="1200" alt="" fetchpriority="high" decoding="async">
         </picture>
       </span>
     </span>
@@ -538,59 +538,24 @@
   </div>
 </section>
 
-<!-- Close: the three ways, once more, and her name -->
-<section class="close" id="close" data-tone="dark" aria-labelledby="closeTitle">
-  <h2 class="close__title" id="closeTitle" data-reveal="text">
-    <span data-show="en">Which piece will be yours?</span>
-    <span data-show="ar" lang="ar">أيُّ قطعةٍ ستكون لكِ؟</span>
-  </h2>
-  <div class="close__paths">
-  <ul class="close__ways">
-    <li><a href="#collection" data-tab="available">
-      <span class="close__n">01</span>
-      <span class="close__main" data-show="en">Ready to purchase</span><span class="close__main" data-show="ar" lang="ar">قطع جاهزة</span>
-      <span class="close__alt" data-show="en" lang="ar" aria-hidden="true">قطع جاهزة</span><span class="close__alt" data-show="ar" lang="en" aria-hidden="true">Ready to purchase</span>
-    </a></li>
-    <li><a href="#collection" data-tab="designs">
-      <span class="close__n">02</span>
-      <span class="close__main" data-show="en">Made to order</span><span class="close__main" data-show="ar" lang="ar">قطعة مشابهة</span>
-      <span class="close__alt" data-show="en" lang="ar" aria-hidden="true">قطعة مشابهة</span><span class="close__alt" data-show="ar" lang="en" aria-hidden="true">Made to order</span>
-    </a></li>
-    <li><a href="#request" data-path="custom">
-      <span class="close__n">03</span>
-      <span class="close__main" data-show="en">Custom creation</span><span class="close__main" data-show="ar" lang="ar">تصميم خاص</span>
-      <span class="close__alt" data-show="en" lang="ar" aria-hidden="true">تصميم خاص</span><span class="close__alt" data-show="ar" lang="en" aria-hidden="true">Custom creation</span>
-    </a></li>
-  </ul>
-  </div>
-
-  <div class="close__sign" aria-hidden="true">
-  <div class="close__lockup">
-  <p class="close__name" dir="rtl">
-    <span class="close__word" lang="ar" dir="rtl">حنين</span>
-    <span class="close__disc"><span class="close__spin">
-      <picture>
-        <source type="image/webp" srcset="img/hanin/plate-disc-700.webp">
-        <img src="img/hanin/plate-disc.jpg" width="1200" height="1200" alt="" loading="lazy" decoding="async">
-      </picture>
-    </span></span>
-    <span class="close__word" lang="ar" dir="rtl">دبّاح</span>
-  </p>
-  </div>
-  <p class="close__latin" lang="en">Hanin Dabbah</p>
-  </div>
-
+<!-- Close: name lockup + compact footer -->
+<section class="close" id="close" data-tone="dark" aria-labelledby="closeSign">
   <footer class="ftr">
-    <div class="ftr__brand">
-      <p class="ftr__mark" lang="ar">حنين دبّاح</p>
-      <p class="ftr__mark-en ui" lang="en">HANIN DABBAH</p>
+    <div class="ftr__sign" id="closeSign">
+      <div class="close__lockup">
+        <p class="close__name" dir="rtl">
+          <span class="close__word close__word--first" lang="ar" dir="rtl">حنين</span>
+          <span class="close__disc"><span class="close__spin">
+            <picture>
+              <source type="image/webp" srcset="img/hanin/plate-disc-700.webp">
+              <img src="img/hanin/plate-disc.png" width="1200" height="1200" alt="" loading="lazy" decoding="async">
+            </picture>
+          </span></span>
+          <span class="close__word close__word--last" lang="ar" dir="rtl">دبّاح</span>
+        </p>
+      </div>
+      <p class="close__latin" lang="en">Hanin Dabbah</p>
     </div>
-    <nav class="ftr__nav" aria-label="روابط التذييل">
-      <a href="#ways"><span data-show="en">Three ways</span><span data-show="ar" lang="ar">طرق الاقتناء</span></a>
-      <a href="#collection"><span data-show="en">Collection</span><span data-show="ar" lang="ar">المجموعة</span></a>
-      <a href="#about"><span data-show="en">About</span><span data-show="ar" lang="ar">عن حنين</span></a>
-      <a href="#request" data-path="custom"><span data-show="en">Custom piece</span><span data-show="ar" lang="ar">تصميم خاص</span></a>
-    </nav>
     <p class="ftr__links">
       <a data-contact="whatsapp" hidden>واتساب</a>
       <a data-contact="instagram" hidden>إنستغرام</a>
@@ -600,7 +565,7 @@
       <button type="button" class="lang i18n-ui" data-lang-toggle hidden>
         <span data-show="en" lang="ar">العربية</span><span data-show="ar" lang="en">English</span>
       </button>
-      <small>© <span data-year>٢٠٢٦</span> <span lang="ar">حنين دبّاح</span></small>
+      <small class="ftr__copy" lang="en">© <span data-year></span> Hanin Dabbah</small>
     </div>
   </footer>
 </section>
